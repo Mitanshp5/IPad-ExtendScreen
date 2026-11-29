@@ -1,6 +1,10 @@
 # ExtendScreen
 
-Use an iPad mini (1st Gen, iOS 9.3.5) as an extended second monitor for Windows 10/11 over USB cable or Wi-Fi with touch and keyboard input forwarding.
+Turn an older jailbroken iPad into a second display for Windows 10/11. Connect over USB or Wi-Fi and send touch and keyboard input back to the PC.
+
+![A Windows window straddles the main monitor and the iPad in the illustrated demo.](docs/images/desktop-handoff.webp)
+
+*An extended desktop, not a mirror.* This still is from **One more screen**, the 26-second illustrated teaser. After cloning the repo, open [`promo/index.html`](promo/index.html) in a browser to watch the full animation (internet required for fonts and GSAP).
 
 ---
 
@@ -111,6 +115,8 @@ sudo apt install python3 python3-pil ffmpeg libxtst6 libx11-6 usbmuxd libimobile
 ```
 
 #### USB Cable Mode (Recommended)
+
+![Illustrated ExtendScreen settings with USB cable selected and the cable plugged into the iPad.](docs/images/usb-setup.webp)
 
 1. Open **Extend Screen** on the iPad.
 2. Tap **Settings**, select **Connection mode: USB cable**, and tap **Save**.
